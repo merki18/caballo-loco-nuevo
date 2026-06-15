@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Heladería Caballo Loco – Más de 50 años elaborando el helado artesanal más rico de Miramar. Ubicados en la peatonal, entre calles 14 y 16." />
+  <meta name="keywords"
+    content="heladería, helado artesanal, Miramar, Caballo Loco, sabores, dulce de leche, chocolate" />
+  <meta name="author" content="Heladería Caballo Loco" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Heladería Caballo Loco – Miramar" />
+  <meta property="og:description" content="Más de 50 años de tradición artesanal en el corazón de Miramar." />
+  <meta property="og:type" content="website" />
+
+  <title>Heladería Caballo Loco – Miramar</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+
+  <!-- ===================== SKIP LINK (accesibilidad) ===================== -->
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar__inner">
+      <a href="#inicio" class="navbar__logo" aria-label="Caballo Loco – Inicio">
+        <img src="assets/images/logo.png" alt="Logo Caballo Loco" class="logo-img" />
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"
+        aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="navbar__menu" id="navMenu" role="navigation" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+          <li><a href="#sabores" class="nav-link">Sabores</a></li>
+          <li><a href="#productos" class="nav-link">Productos</a></li>
+          <li><a href="#promos" class="nav-link">Promos</a></li>
+          <li><a href="#opiniones" class="nav-link">Opiniones</a></li>
+          <li><a href="#contacto" class="nav-link nav-link--cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio" aria-label="Bienvenida">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__blob hero__blob--1"></div>
+        <div class="hero__blob hero__blob--2"></div>
+        <div class="hero__blob hero__blob--3"></div>
+      </div>
+
+      <!-- Imagen decorativa de fondo con overlay -->
+      <div class="hero__image-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1567506109-4454ceda4af6?w=1600&q=80&auto=format&fit=crop" alt=""
+          loading="eager" />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content container">
+        <div class="hero__badge" aria-label="Más de 50 años de trayectoria">
+          <span>✦ Más de 50 años ✦</span>
+        </div>
+        <h1 class="hero__title">
+          El helado que<br />
+          <em>enamora</em> Miramar
+        </h1>
+        <p class="hero__subtitle">
+          Más de 50 años elaborando helados 100% artesanales<br class="hide-mobile" />
+          en el corazón de la peatonal.
+        </p>
+        <div class="hero__actions">
+          <a href="#sabores" class="btn btn--primary">Ver nuestros sabores</a>
+          <a href="#contacto" class="btn btn--ghost">Hacer un pedido</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">Explorar</span>
+      </div>
+    </section>
+
+    <!-- ===================== STATS STRIP ===================== -->
+    <section class="stats-strip" aria-label="Datos destacados">
+      <div class="container stats-strip__inner">
+        <div class="stat" data-count="50">
+          <span class="stat__num" aria-label="Más de 50 años">50+</span>
+          <span class="stat__label">Años de tradición</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat" data-count="60">
+          <span class="stat__num" aria-label="Más de 60 sabores">60+</span>
+          <span class="stat__label">Sabores artesanales</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__num">100%</span>
+          <span class="stat__label">Ingredientes naturales</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__num">♥</span>
+          <span class="stat__label">Ícono de Miramar</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NOSOTROS ===================== -->
+    <section class="nosotros section" id="nosotros" aria-labelledby="nosotros-heading">
+      <div class="container nosotros__inner">
+        <div class="nosotros__media">
+          <div class="nosotros__img-wrap">
+            <img src="assets/images/heladeria-caballo-loco.jpg"
+              alt="Interior de Heladería Caballo Loco en Miramar" loading="lazy" width="700" height="520" />
+            <div class="nosotros__img-badge" aria-hidden="true">
+              <span class="badge-year">50+</span>
+              <span class="badge-label">Años</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="nosotros__text">
+          <p class="section-eyebrow">Nuestra historia</p>
+          <h2 id="nosotros-heading" class="section-title">Más de medio siglo<br /><em>endulzando Miramar</em></h2>
+          <p class="nosotros__lead">
+            Caballo Loco nació en la peatonal de Miramar y se convirtió, con el paso de los años, en
+            un verdadero ícono de la ciudad. Generación tras generación, familias y veraneantes
+            regresan a buscar ese sabor que no se olvida.
+          </p>
+          <p>
+            Nuestro proceso artesanal preserva las técnicas que nos legaron nuestros fundadores:
+            ingredientes seleccionados, elaboración propia y la pasión de un equipo que ama lo que hace.
+            Cada cucharada es un reencuentro con la infancia y una invitación a crear nuevos recuerdos.
+          </p>
+          <ul class="nosotros__pillars" aria-label="Nuestros valores">
+            <li>
+              <span class="pillar-icon" aria-hidden="true">🌿</span>
+              <div>
+                <strong>Ingredientes naturales</strong>
+                <span>Solo lo mejor, sin atajos</span>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-icon" aria-hidden="true">🤲</span>
+              <div>
+                <strong>Elaboración artesanal</strong>
+                <span>Hecho con manos y corazón</span>
+              </div>
+            </li>
+            <li>
+              <span class="pillar-icon" aria-hidden="true">🏖️</span>
+              <div>
+                <strong>Alma miramarense</strong>
+                <span>El sabor del verano en el mar</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SABORES ===================== -->
+    <section class="sabores section section--tinted" id="sabores" aria-labelledby="sabores-heading">
+      <div class="container">
+        <p class="section-eyebrow center">El menú</p>
+        <h2 id="sabores-heading" class="section-title center">Nuestros <em>sabores</em></h2>
+        <p class="section-sub center">
+          Más de 60 sabores artesanales en cuatro grandes familias. Siempre frescos, siempre únicos.
+        </p>
+
+        <!-- Filtros de categoría -->
+        <div class="sabores__filters" aria-label="Filtrar sabores por categoría">
+          <button class="filter-btn active" aria-pressed="true" data-filter="all">Todos</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="chocolate">Chocolate</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="ddl">Dulce de leche</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="cremas">Cremas</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="frutales">Frutales</button>
+        </div>
+
+        <div class="sabores__grid" id="sabores-grid">
+
+          <!-- CHOCOLATE -->
+          <article class="flavor-card" data-category="chocolate" aria-label="Chocolate">
+            <div class="flavor-card__visual" style="--c1:#3d1a0e;--c2:#7b3520;">
+              <span class="flavor-emoji" aria-hidden="true">🍫</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Chocolate</h3>
+              <p>Intenso, puro y sin concesiones. La base de todos los chocolates.</p>
+              <span class="flavor-tag">Clásico</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="chocolate" aria-label="Chocolate Caballo Loco">
+            <div class="flavor-card__visual" style="--c1:#2c1108;--c2:#9b4a1f;">
+              <span class="flavor-emoji" aria-hidden="true">⭐</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Chocolate Caballo Loco</h3>
+              <p>Nuestra firma secreta. Un chocolate con ingredientes que solo nosotros conocemos.</p>
+              <span class="flavor-tag flavor-tag--special">Especialidad</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="chocolate" aria-label="Mousse de chocolate">
+            <div class="flavor-card__visual" style="--c1:#1a0a05;--c2:#6b2c12;">
+              <span class="flavor-emoji" aria-hidden="true">☁️</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Mousse de chocolate</h3>
+              <p>Cremoso, aireado y con un sabor que envuelve el paladar.</p>
+              <span class="flavor-tag">Premium</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="chocolate" aria-label="Chocotorta">
+            <div class="flavor-card__visual" style="--c1:#2d1b0e;--c2:#c4762a;">
+              <span class="flavor-emoji" aria-hidden="true">🎂</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Chocotorta</h3>
+              <p>El postre argentino más querido, ahora en versión helado.</p>
+              <span class="flavor-tag">Favorito</span>
+            </div>
+          </article>
+
+          <!-- DDL -->
+          <article class="flavor-card" data-category="ddl" aria-label="Dulce de leche">
+            <div class="flavor-card__visual" style="--c1:#7a4a10;--c2:#c4762a;">
+              <span class="flavor-emoji" aria-hidden="true">🥛</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Dulce de leche</h3>
+              <p>El sabor más argentino del mundo. Cremoso y profundo.</p>
+              <span class="flavor-tag">Clásico</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="ddl" aria-label="Dulce de leche Caballo Loco">
+            <div class="flavor-card__visual" style="--c1:#5c3409;--c2:#e88b2c;">
+              <span class="flavor-emoji" aria-hidden="true">⭐</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>DDL Caballo Loco</h3>
+              <p>Nuestra versión con granizado y trozos sorpresa. Incomparable.</p>
+              <span class="flavor-tag flavor-tag--special">Especialidad</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="ddl" aria-label="Dulce de leche con brownie">
+            <div class="flavor-card__visual" style="--c1:#3d2204;--c2:#c47a2a;">
+              <span class="flavor-emoji" aria-hidden="true">🍫</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>DDL con Brownie</h3>
+              <p>Trozos de brownie casero fundidos en el dulce de leche.</p>
+              <span class="flavor-tag">Premium</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="ddl" aria-label="Tramontana">
+            <div class="flavor-card__visual" style="--c1:#8b5a1a;--c2:#d4942e;">
+              <span class="flavor-emoji" aria-hidden="true">✨</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Tramontana</h3>
+              <p>Una combinación clásica con el toque cremoso que nos distingue.</p>
+              <span class="flavor-tag">Tradicional</span>
+            </div>
+          </article>
+
+          <!-- CREMAS -->
+          <article class="flavor-card" data-category="cremas" aria-label="Sambayón">
+            <div class="flavor-card__visual" style="--c1:#c4952a;--c2:#f0c060;">
+              <span class="flavor-emoji" aria-hidden="true">🍷</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Sambayón</h3>
+              <p>Elegante y sofisticado. Con su toque alcohólico, el favorito de los adultos.</p>
+              <span class="flavor-tag">Clásico</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="cremas" aria-label="Sambayón Caballo Loco">
+            <div class="flavor-card__visual" style="--c1:#9a6e0e;--c2:#f5d070;">
+              <span class="flavor-emoji" aria-hidden="true">⭐</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Sambayón Caballo Loco</h3>
+              <p>Nuestra versión especial con granizado y secretos de la casa.</p>
+              <span class="flavor-tag flavor-tag--special">Especialidad</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="cremas" aria-label="Crema Caballo Loco">
+            <div class="flavor-card__visual" style="--c1:#e8c080;--c2:#f5e0a0;">
+              <span class="flavor-emoji" aria-hidden="true">🌟</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Crema Caballo Loco</h3>
+              <p>Nuestra crema insignia. Un secreto bien guardado por décadas.</p>
+              <span class="flavor-tag flavor-tag--special">Especialidad</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="cremas" aria-label="Café a la crema">
+            <div class="flavor-card__visual" style="--c1:#5c3a1e;--c2:#a0733a;">
+              <span class="flavor-emoji" aria-hidden="true">☕</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Café a la crema</h3>
+              <p>Intensidad del café de especialidad con la suavidad de la crema.</p>
+              <span class="flavor-tag">Premium</span>
+            </div>
+          </article>
+
+          <!-- FRUTALES -->
+          <article class="flavor-card" data-category="frutales" aria-label="Frutilla">
+            <div class="flavor-card__visual" style="--c1:#c23455;--c2:#f07090;">
+              <span class="flavor-emoji" aria-hidden="true">🍓</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Frutilla</h3>
+              <p>Fresca, natural y vibrante. Hecha con frutillas de temporada.</p>
+              <span class="flavor-tag">Clásico</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="frutales" aria-label="Limón al champagne">
+            <div class="flavor-card__visual" style="--c1:#a0a010;--c2:#e0e040;">
+              <span class="flavor-emoji" aria-hidden="true">🍋</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Limón al champagne</h3>
+              <p>El brillo del limón con las burbujas del champagne. Refrescante.</p>
+              <span class="flavor-tag">Premium</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="frutales" aria-label="Lemon Pie">
+            <div class="flavor-card__visual" style="--c1:#c8a800;--c2:#f5d430;">
+              <span class="flavor-emoji" aria-hidden="true">🥧</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Lemon Pie</h3>
+              <p>La acidez del limón con el dulzor del merengue. Una obra de arte.</p>
+              <span class="flavor-tag">Favorito</span>
+            </div>
+          </article>
+
+          <article class="flavor-card" data-category="frutales" aria-label="Maracuyá">
+            <div class="flavor-card__visual" style="--c1:#c06010;--c2:#f0a030;">
+              <span class="flavor-emoji" aria-hidden="true">🌺</span>
+            </div>
+            <div class="flavor-card__body">
+              <h3>Maracuyá</h3>
+              <p>Tropical, aromático e irresistible. Un sabor que sorprende.</p>
+              <span class="flavor-tag">Tropical</span>
+            </div>
+          </article>
+
+        </div><!-- /sabores-grid -->
+
+        <p class="sabores__more">
+          ¿Querés ver los más de 60 sabores? <a href="#contacto">Consultanos por WhatsApp</a> o pasate por la heladería.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCTOS ===================== -->
+    <section class="productos section" id="productos" aria-labelledby="productos-heading">
+      <div class="container">
+        <p class="section-eyebrow center">Nuestras presentaciones</p>
+        <h2 id="productos-heading" class="section-title center">Productos <em>icónicos</em></h2>
+        <p class="section-sub center">
+          De la cucurrucha al kilo, cada presentación está pensada para un momento especial.
+        </p>
+      </div>
+
+      <div class="productos__scroll-container" role="list" aria-label="Presentaciones disponibles">
+
+        <article class="producto-card" role="listitem">
+          <div class="producto-card__img producto-card__img--contain">
+            <img src="assets/images/pipa.jpg" alt="La Pipa – producto estrella de Caballo Loco" loading="lazy"
+              width="500" height="400" />
+
+          </div>
+          <div class="producto-card__body">
+            <h3>La Pipa</h3>
+            <p>
+              Nuestro producto más icónico. Con su forma especial y su pico para disfrutar,
+              la Pipa es una experiencia única que encanta a chicos y grandes.
+              Un símbolo de Caballo Loco desde siempre.
+            </p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Consultar</a>
+          </div>
+        </article>
+
+        <article class="producto-card" role="listitem">
+          <div class="producto-card__img">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500&q=80&auto=format&fit=crop"
+              alt="Cucuruchos artesanales de Caballo Loco" loading="lazy" width="500" height="400" />
+          </div>
+          <div class="producto-card__body">
+            <h3>Cucurucho & Vaso</h3>
+            <p>
+              El clásico de siempre. Una o dos bochas de tu sabor favorito,
+              en cucurucho crujiente o en vaso. El ritual del verano en Miramar.
+            </p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Consultar</a>
+          </div>
+        </article>
+
+        <article class="producto-card" role="listitem">
+          <div class="producto-card__img producto-card__img--contain">
+            <img src="assets/images/cubanitos.jpg" alt="Cubanitos de Caballo Loco" loading="lazy" width="500"
+              height="400" />
+          </div>
+          <div class="producto-card__body">
+            <h3>Cubanitos</h3>
+            <p>
+              Capas crocantes de chocolate rellenas con helado cremoso de chocolate
+              o dulce de leche. Cada mordisco es una explosión de placer.
+            </p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Consultar</a>
+          </div>
+        </article>
+
+        <article class="producto-card" role="listitem">
+          <div class="producto-card__img">
+            <img src="https://images.unsplash.com/photo-1580915411954-282cb185f896?w=500&q=80&auto=format&fit=crop"
+              alt="Helado por kilo para llevar a casa" loading="lazy" width="500" height="400" />
+          </div>
+          <div class="producto-card__body">
+            <h3>Por kilo</h3>
+            <p>
+              Llevate el helado a casa o al departamento. Elegís los sabores,
+              nosotros lo preparamos en el momento. Perfecto para compartir.
+            </p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Consultar</a>
+          </div>
+        </article>
+
+        <article class="producto-card" role="listitem">
+          <div class="producto-card__img">
+            <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=500&q=80&auto=format&fit=crop"
+              alt="Postres helados artesanales" loading="lazy" width="500" height="400" />
+          </div>
+          <div class="producto-card__body">
+            <h3>Postres helados</h3>
+            <p>
+              Para cerrar una comida especial o celebrar un momento memorable.
+              Tortas heladas y postres preparados con los mejores sabores de la casa.
+            </p>
+            <a href="#contacto" class="btn btn--outline btn--sm">Consultar</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Indicadores del scroll -->
+      <div class="scroll-dots" aria-label="Control de carrusel de presentaciones">
+        <button type="button" class="dot active" aria-label="Mostrar producto 1"></button>
+        <button type="button" class="dot" aria-label="Mostrar producto 2"></button>
+        <button type="button" class="dot" aria-label="Mostrar producto 3"></button>
+        <button type="button" class="dot" aria-label="Mostrar producto 4"></button>
+        <button type="button" class="dot" aria-label="Mostrar producto 5"></button>
+      </div>
+    </section>
+
+    <!-- ===================== PROMOS ===================== -->
+    <section class="promos section section--dark" id="promos" aria-labelledby="promos-heading">
+      <div class="container">
+        <p class="section-eyebrow center">Temporada 2025</p>
+        <h2 id="promos-heading" class="section-title center">Especialidades <em>&amp; Promos</em></h2>
+        <p class="section-sub center" style="color:var(--cream-light);">
+          <em>Contenido demostrativo — estos ejemplos pueden reemplazarse por las promos reales de la temporada.</em>
+        </p>
+
+        <div class="promos__grid">
+
+          <article class="promo-card promo-card--featured">
+            <div class="promo-card__label">🔥 Promo del mes</div>
+            <h3>Duo de Especialidades</h3>
+            <p>
+              Dos bochas de cualquier sabor de la línea Caballo Loco en un cucurucho
+              especial bañado en chocolate. La combinación más buscada del verano.
+            </p>
+            <div class="promo-card__detail">
+              <span class="promo-card__desde">Desde</span>
+              <span class="promo-card__price">$4.500</span>
+            </div>
+            <a href="#contacto" class="btn btn--primary btn--sm">Consultar precio</a>
+          </article>
+
+          <article class="promo-card">
+            <div class="promo-card__label">👨‍👩‍👧 Familiar</div>
+            <h3>1 kilo + 2 pipas</h3>
+            <p>
+              Un kilo de helado a elección más dos Pipas para los más chicos.
+              Ideal para el departamento o la jornada de playa.
+            </p>
+            <a href="#contacto" class="btn btn--ghost btn--sm">Consultar</a>
+          </article>
+
+          <article class="promo-card">
+            <div class="promo-card__label">🌙 Tarde-noche</div>
+            <h3>Happy hour heladero</h3>
+            <p>
+              Todas las tardes a partir de las 18h, la segunda bocha
+              al mismo precio. Solo por tiempo limitado.
+            </p>
+            <a href="#contacto" class="btn btn--ghost btn--sm">Consultar</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OPINIONES ===================== -->
+    <section class="opiniones section" id="opiniones" aria-labelledby="opiniones-heading">
+      <div class="container">
+        <p class="section-eyebrow center">Lo que dicen de nosotros</p>
+        <h2 id="opiniones-heading" class="section-title center">Opiniones de <em>clientes</em></h2>
+        <p class="section-sub center">
+          Inspirado en las valoraciones de Google Maps. No se atribuyen comentarios textuales a personas reales.
+        </p>
+
+        <div class="opiniones__track" role="list" aria-label="Testimonios de clientes">
+
+          <article class="review-card" role="listitem">
+            <div class="review-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-card__text">
+              "Cada verano que venimos a Miramar, lo primero que hacemos es pasar por Caballo Loco.
+              El helado de sambayón no tiene comparación, y los chicos se vuelven locos con las pipas."
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">M</div>
+              <div>
+                <strong>M. G.</strong>
+                <span>Buenos Aires</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card" role="listitem">
+            <div class="review-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-card__text">
+              "Genuinamente el mejor helado artesanal que probé en la costa. El dulce de leche
+              Caballo Loco es algo que no se encuentra en ningún otro lado. Muy recomendable."
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">R</div>
+              <div>
+                <strong>R. L.</strong>
+                <span>Mar del Plata</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card" role="listitem">
+            <div class="review-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-card__text">
+              "Tradición pura. Más de 50 años no son casualidad. Calidad constante,
+              atención amable y una ubicación perfecta en la peatonal. Volvemos siempre."
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">P</div>
+              <div>
+                <strong>P. V.</strong>
+                <span>La Plata</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card" role="listitem">
+            <div class="review-card__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="review-card__text">
+              "Mi hijo pidió helado de chocolate Caballo Loco todos los días de las vacaciones.
+              Con eso está todo dicho. Un sabor que queda grabado en la memoria."
+            </p>
+            <div class="review-card__author">
+              <div class="review-card__avatar" aria-hidden="true">C</div>
+              <div>
+                <strong>C. R.</strong>
+                <span>Córdoba</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="opiniones__gmaps">
+          <a href="https://www.google.com/maps/place/Helader%C3%ADa+Caballo+Loco/@-38.27347,-57.8367868,17z"
+            target="_blank" rel="noopener noreferrer" class="btn btn--outline"
+            aria-label="Ver opiniones en Google Maps (abre en nueva pestaña)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg>
+            Ver todas las opiniones en Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section class="contacto section section--tinted" id="contacto" aria-labelledby="contacto-heading">
+      <div class="container contacto__inner">
+
+        <div class="contacto__info">
+          <p class="section-eyebrow">Encontranos</p>
+          <h2 id="contacto-heading" class="section-title">Dónde <em>estamos</em></h2>
+
+          <ul class="contacto__details" aria-label="Información de contacto">
+            <li>
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                <span>Peatonal de Miramar, entre calles 14 y 16<br />Miramar, Buenos Aires, Argentina</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">🕐</span>
+              <div>
+                <strong>Horarios</strong>
+                <span>Todos los días durante temporada<br />Consultar horarios fuera de temporada</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Teléfono</strong>
+                <a href="tel:+542291420529">02291 - 420529</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">📸</span>
+              <div>
+                <strong>Instagram</strong>
+                <a href="https://www.instagram.com/heladeriacaballoloco/" target="_blank"
+                  rel="noopener noreferrer">@heladeriacaballoloco</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contacto__actions">
+            <a href="https://www.google.com/maps/dir//Helader%C3%ADa+Caballo+Loco,+C.+21+754,+B7607+Miramar,+Provincia+de+Buenos+Aires/@-38.27347,-57.8367868,17z/data=!4m17!1m7!3m6!1s0x958510ec92e7c095:0x7144347f64064bb0!2sHelader%C3%ADa+Caballo+Loco!8m2!3d-38.2734742!4d-57.8342119!16s%2Fg%2F11c2pnl9v1!4m8!1m0!1m5!1m1!1s0x958510ec92e7c095:0x7144347f64064bb0!2m2!1d-57.8342119!2d-38.2734742!3e3?authuser=0&entry=ttu&g_ep=EgoyMDI2MDYwMy4xIKXMDSoASAFQAw%3D%3D"
+              target="_blank" rel="noopener noreferrer" class="btn btn--primary"
+              aria-label="Cómo llegar a Caballo Loco (abre Google Maps)">Cómo llegar</a>
+            <a href="tel:+542291420529" class="btn btn--outline">Llamar ahora</a>
+          </div>
+        </div>
+
+        <div class="contacto__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3132.257267662016!2d-57.83643278407342!3d-38.273528768264704!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x958510ec92e7c095%3A0x7144347f64064bb0!2sHelader%C3%ADa%20Caballo%20Loco!5e0!3m2!1ses!2sar!4v1681191472429!5m2!1ses!2sar"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Heladería Caballo Loco en Google Maps"
+            aria-label="Mapa de ubicación de Heladería Caballo Loco"></iframe>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <a href="#inicio" class="navbar__logo footer__logo" aria-label="Volver al inicio">
+          <img src="assets/images/logo.png" alt="Logo Caballo Loco" class="logo-img" />
+        </a>
+        <p>El helado artesanal de Miramar.<br />Más de 50 años de tradición.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <h3>Secciones</h3>
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#sabores">Sabores</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#promos">Promos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact">
+        <h3>Contacto</h3>
+        <p>Peatonal entre calles 14 y 16<br />Miramar, Buenos Aires</p>
+        <a href="tel:+542291420529">02291 - 420529</a>
+      </div>
+
+      <div class="footer__social">
+        <h3>Seguinos</h3>
+        <div class="social-links">
+          <a href="https://www.instagram.com/heladeriacaballoloco/" target="_blank" rel="noopener noreferrer"
+            class="social-link" aria-label="Instagram de Caballo Loco">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+            </svg>
+            Instagram
+          </a>
+          <a href="https://www.google.com/maps/place/Helader%C3%ADa+Caballo+Loco/@-38.2734742,-57.8342119,17z/data=!3m1!4b1!4m6!3m5!1s0x958510ec92e7c095:0x7144347f64064bb0!8m2!3d-38.2734742!4d-57.8342119!16s%2Fg%2F11c2pnl9v1?hl=es&entry=ttu&g_ep=EgoyMDI2MDYwOS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Ver en Google Maps">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+            </svg>
+            Google Maps
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Heladería Caballo Loco. Todos los derechos reservados.</p>
+        <p>Miramar, Buenos Aires, Argentina</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/542291420529" target="_blank" rel="noopener noreferrer" class="whatsapp-fab"
+    aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver al inicio de la página">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+      aria-hidden="true">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
